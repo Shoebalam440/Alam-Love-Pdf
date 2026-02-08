@@ -1,0 +1,97 @@
+/* Animations */
+.fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Spinner */
+.loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid var(--primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 50px auto;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Drop Zone Styles */
+.drop-zone {
+    background: #F8F9FA;
+    border: 2px dashed var(--primary);
+    border-radius: 20px;
+    padding: 80px 20px;
+    text-align: center;
+    transition: all 0.3s;
+    cursor: pointer;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.drop-zone:hover,
+.drop-zone.drag-over {
+    background: #FFF0F0;
+    /* Light red tint */
+    border-color: var(--primary-hover);
+    transform: scale(1.01);
+}
+
+.drop-text {
+    margin-top: 16px;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+/* Workspace Area */
+.workspace-area {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* File List (For later) */
+.file-list {
+    margin-top: 30px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.file-item {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.action-bar {
+    margin-top: 30px;
+    text-align: center;
+}

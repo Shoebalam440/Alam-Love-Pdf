@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alam Love PDF | Simple PDF Tools for Everyone</title>
+    <meta name="description"
+        content="Free online PDF tools to merge, split, compress, and convert PDF files. fast, private, and easy to use.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+
+    <!-- Libraries (Deferred) -->
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script src="https://unpkg.com/downloadjs@1.4.7/download.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" onclick="window.location.hash=''; return false;">
+                <i class="fa-solid fa-heart logo-icon"></i>
+                <span>Alam Love PDF</span>
+            </a>
+            <div class="nav-links">
+                <a href="#merge" class="nav-item">Merge PDF</a>
+                <a href="#split" class="nav-item">Split PDF</a>
+                <a href="#compress" class="nav-item">Compress PDF</a>
+            </div>
+            <button class="btn-primary mobile-hidden" onclick="window.location.hash=''">All Tools</button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main id="app">
+        <!-- Views will be injected here by JavaScript -->
+        <div class="loading-spinner"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Alam Love PDF</h3>
+                <p>Making PDF tools accessible, private, and free for everyone.</p>
+            </div>
+
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Tools</h4>
+                    <a href="#merge">Merge</a>
+                    <a href="#split">Split</a>
+                    <a href="#compress">Compress</a>
+                </div>
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#about">About</a>
+                    <a href="#terms">Terms</a>
+                    <a href="#privacy">Privacy</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Alam Love PDF. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="scripts/app.js"></script>
+</body>
+
+</html>
